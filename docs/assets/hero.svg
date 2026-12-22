@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+  <title id="title">REDRIX macOS Fingerprint</title>
+  <desc id="desc">Read-only fingerprint MCU probing for the HP Elite Dragonfly Chromebook. Source, build tools and porting notes. Enrollment and matching are not implemented.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b36"/><stop offset="1" stop-color="#080d1d"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#6366f1" stop-opacity=".23"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#52628a" stroke-opacity=".10"/></pattern>
+  </defs>
+  <rect width="1280" height="480" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="480" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1035" cy="222" rx="380" ry="340" fill="url(#glow)"/>
+  <path d="M28 1H1252" stroke="url(#accent)" stroke-width="2" opacity=".7"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="56" y="48" width="240" height="29" rx="14.5" fill="#152e43" stroke="#25506a"/>
+    <circle cx="74" cy="62.5" r="3.5" fill="#67e8f9"/>
+    <text x="86" y="67" fill="#b8f2f7" font-size="11" font-weight="650" letter-spacing="2">SOURCE · BUILD · PORTING</text>
+    <text x="52" y="184" fill="#f3f6ff" font-size="102" font-weight="750" letter-spacing="-4">REDRIX</text>
+    <text x="58" y="236" fill="url(#accent)" font-size="35" font-weight="550" letter-spacing=".3">macOS Fingerprint</text>
+    <text x="58" y="280" fill="#b2bed8" font-size="18">GSPI transport &amp; read-only MCU probing</text>
+    <text x="58" y="313" fill="#8494b6" font-size="14" letter-spacing=".4">HP ELITE DRAGONFLY CHROMEBOOK  /  INTEL x86_64</text>
+    <g transform="translate(58 357)">
+      <rect width="128" height="34" rx="8" fill="#112e3b" stroke="#205064"/>
+      <text x="64" y="22" text-anchor="middle" fill="#9ee7f2" font-size="12" font-weight="600">GSPI / EC V3</text>
+      <rect x="140" width="160" height="34" rx="8" fill="#24213f" stroke="#49416d"/>
+      <text x="220" y="22" text-anchor="middle" fill="#c7b9f5" font-size="12" font-weight="600">READ-ONLY PROBE</text>
+      <rect x="312" width="136" height="34" rx="8" fill="#19233b" stroke="#354563"/>
+      <text x="380" y="22" text-anchor="middle" fill="#bac9e8" font-size="10" font-weight="600">39 HOST SCENARIOS</text>
+    </g>
+    <text x="58" y="439" fill="#b29a74" font-size="11" letter-spacing="1.7">DEVELOPMENT BASELINE · NO ENROLLMENT OR MATCHING</text>
+    <g transform="translate(867 91)">
+      <rect x="0" y="0" width="314" height="278" rx="18" fill="#101b32" stroke="#344468"/>
+      <rect x="18" y="18" width="278" height="210" rx="11" fill="#0b1325" stroke="#223450"/>
+      <g transform="translate(-91 -22) scale(1.15)">
+        <path d="M196 105c0-24 36-24 36 0v26c0 20-6 33-15 47M184 129v-25c0-41 60-41 60 0v29c0 19-4 35-12 49M207 103v25c0 20-6 34-15 47M172 131v-27c0-55 84-55 84 0v21M219 104v25c0 17-5 34-12 47" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <text x="157" y="210" text-anchor="middle" fill="#9b8bb9" font-size="9" letter-spacing="2">IDENTITY · VERSIONS · CAPABILITIES</text>
+      <path d="M0 249H314" stroke="#344468"/>
+      <circle cx="23" cy="264" r="3" fill="#67e8f9"/>
+      <text x="36" y="268" fill="#93a8cc" font-size="10" letter-spacing="1.4">BOARD-SPECIFIC / TESTABLE</text>
+      <path d="M91 294H223M157 279v15" fill="none" stroke="#344468" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

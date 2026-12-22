@@ -1,0 +1,19 @@
+# Local builds and dependencies
+/build/
+/dist/
+/.deps/
+/.venv/
+__pycache__/
+*.py[cod]
+*.o
+*.dSYM/
+*.kext/
+*.log
+.DS_Store
+Thumbs.db
+# Device evidence and private build inputs
+/private/
+/local/
+/diagnostics/
+/DSM/
+/KDK/
